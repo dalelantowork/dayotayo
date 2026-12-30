@@ -1,0 +1,8 @@
+# Only the locked files belong here. Never add keys, passcodes, sheets or source zips.
+*
+!.gitignore
+!.gitattributes
+!README.md
+!DayoTayo.apk
+!list.bin
+!p[0-9].bin
